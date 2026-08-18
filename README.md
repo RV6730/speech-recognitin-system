@@ -1,6 +1,12 @@
 # 🎙️ AI Speech Recognition System (Speech-to-Text)
 
-A functional, end-to-end automatic speech recognition (ASR) tool built with Python, Hugging Face Transformers, and Streamlit. This application utilizes OpenAI's `whisper-small` model to accurately transcribe audio files into text.
+A functional, end-to-end automatic speech recognition (ASR) tool built with Python, Hugging Face Transformers, and Streamlit. This application utilizes OpenAI's `whisper-small` model to accurately [...]
+
+## 🔗 Live Demo
+
+You can access the hosted Streamlit app here:
+
+https://speech-recognitin-system-cowqwow9kvznwpfgc4y8mw.streamlit.app/
 
 ## 🚀 Features
 - **Zero-Shot Transcription:** Leverages state-of-the-art sequence-to-sequence transformer architecture for highly accurate text generation.
@@ -17,3 +23,5 @@ A functional, end-to-end automatic speech recognition (ASR) tool built with Pyth
 **Running the CLI Showcase:**
 ```bash
 python cli_demo.py sample_audio.wav
+
+```
